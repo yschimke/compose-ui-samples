@@ -454,11 +454,11 @@ fun CustomizedLookaheadAnimationVisualDebuggingSamplePreview() = androidx.compos
 
 @Preview
 @Composable
-fun CustomOutlinedTextFieldBasedOnDecorationBoxPreview() = androidx.compose.material.samples.CustomOutlinedTextFieldBasedOnDecorationBox()
+fun CustomPageSizeSamplePreview() = androidx.compose.foundation.samples.CustomPageSizeSample()
 
 @Preview
 @Composable
-fun CustomPageSizeSamplePreview() = androidx.compose.foundation.samples.CustomPageSizeSample()
+fun CustomPolygonShapeSamplePreview() = androidx.compose.foundation.samples.CustomPolygonShapeSample()
 
 @Preview
 @Composable
@@ -467,10 +467,6 @@ fun CustomPullRefreshSamplePreview() = androidx.compose.material.samples.CustomP
 @Preview
 @Composable
 fun CustomSaverSamplePreview() = androidx.compose.runtime.saveable.samples.CustomSaverSample()
-
-@Preview
-@Composable
-fun CustomTextFieldBasedOnDecorationBoxPreview() = androidx.compose.material.samples.CustomTextFieldBasedOnDecorationBox()
 
 @Preview
 @Composable
@@ -535,6 +531,10 @@ fun DetectVerticalDragGesturesSamplePreview() = androidx.compose.foundation.samp
 @Preview
 @Composable
 fun DeterminateProgressSemanticsSamplePreview() = androidx.compose.foundation.samples.DeterminateProgressSemanticsSample()
+
+@Preview
+@Composable
+fun DirectionalPolygonShapeSamplePreview() = androidx.compose.foundation.samples.DirectionalPolygonShapeSample()
 
 @Preview
 @Composable
@@ -874,6 +874,14 @@ fun LazyLayoutItemProviderSamplePreview() = androidx.compose.foundation.samples.
 
 @Preview
 @Composable
+fun LazyListCacheWindowSamplePreview() = androidx.compose.foundation.samples.LazyListCacheWindowSample()
+
+@Preview
+@Composable
+fun LazyListPrefetchStrategyMigrationSamplePreview() = androidx.compose.foundation.samples.LazyListPrefetchStrategyMigrationSample()
+
+@Preview
+@Composable
 fun LazyRowSamplePreview() = androidx.compose.foundation.samples.LazyRowSample()
 
 @Preview
@@ -883,6 +891,10 @@ fun LeadingIconTabsPreview() = androidx.compose.material.samples.LeadingIconTabs
 @Preview
 @Composable
 fun LinearProgressIndicatorSamplePreview() = androidx.compose.material.samples.LinearProgressIndicatorSample()
+
+@Preview
+@Composable
+fun LineHeightStylePerLineSamplePreview() = androidx.compose.ui.text.samples.LineHeightStylePerLineSample()
 
 @Preview
 @Composable
@@ -983,6 +995,10 @@ fun ModifierUsageSamplePreview() = androidx.compose.ui.samples.ModifierUsageSamp
 @Preview
 @Composable
 fun MoreCorrectUniqueKeysPreview() = androidx.compose.runtime.samples.MoreCorrectUniqueKeys()
+
+@Preview
+@Composable
+fun MorphPolygonShapeSamplePreview() = androidx.compose.foundation.samples.MorphPolygonShapeSample()
 
 @Preview
 @Composable
@@ -1126,6 +1142,10 @@ fun PeriodicKeyframesWithSplinesPreview() = androidx.compose.animation.core.samp
 
 @Preview
 @Composable
+fun PillStarPolygonShapeSamplePreview() = androidx.compose.foundation.samples.PillStarPolygonShapeSample()
+
+@Preview
+@Composable
 fun PinCodeEntryRowSamplePreview() = androidx.compose.foundation.samples.PinCodeEntryRowSample()
 
 @Preview
@@ -1139,6 +1159,14 @@ fun PointerIconSamplePreview() = androidx.compose.ui.samples.PointerIconSample()
 @Preview
 @Composable
 fun PointerInputModifierNodeSamplePreview() = androidx.compose.ui.samples.PointerInputModifierNodeSample()
+
+@Preview
+@Composable
+fun PolygonShapeSamplePreview() = androidx.compose.foundation.samples.PolygonShapeSample()
+
+@Preview
+@Composable
+fun PolygonShapeWithRoundingFractionSamplePreview() = androidx.compose.foundation.samples.PolygonShapeWithRoundingFractionSample()
 
 @Preview
 @Composable
@@ -1210,6 +1238,14 @@ fun RotateSamplePreview() = androidx.compose.ui.samples.RotateSample()
 
 @Preview
 @Composable
+fun RoundedCornerShapeToPolygonShapeSamplePreview() = androidx.compose.foundation.samples.RoundedCornerShapeToPolygonShapeSample()
+
+@Preview
+@Composable
+fun RuntimeTransformedPolygonShapeSamplePreview() = androidx.compose.foundation.samples.RuntimeTransformedPolygonShapeSample()
+
+@Preview
+@Composable
 fun SameWidthBoxesPreview() = androidx.compose.foundation.layout.samples.SameWidthBoxes()
 
 @Preview
@@ -1231,6 +1267,10 @@ fun ScaffoldWithCustomSnackbarPreview() = androidx.compose.material.samples.Scaf
 @Preview
 @Composable
 fun ScaffoldWithSimpleSnackbarPreview() = androidx.compose.material.samples.ScaffoldWithSimpleSnackbar()
+
+@Preview
+@Composable
+fun ScaledToFitPolygonShapeSamplePreview() = androidx.compose.foundation.samples.ScaledToFitPolygonShapeSample()
 
 @Preview
 @Composable
@@ -1534,6 +1574,10 @@ fun StampedPathEffectSamplePreview() = androidx.compose.ui.graphics.samples.Stam
 
 @Preview
 @Composable
+fun StarPolygonShapeSamplePreview() = androidx.compose.foundation.samples.StarPolygonShapeSample()
+
+@Preview
+@Composable
 fun StepRangeSliderSamplePreview() = androidx.compose.material.samples.StepRangeSliderSample()
 
 @Preview
@@ -1587,6 +1631,10 @@ fun SwitchSamplePreview() = androidx.compose.material.samples.SwitchSample()
 @Preview
 @Composable
 fun SymmetricPaddingModifierPreview() = androidx.compose.foundation.layout.samples.SymmetricPaddingModifier()
+
+@Preview
+@Composable
+fun TaskDispatchersSamplePreview() = androidx.compose.ui.samples.TaskDispatchersSample()
 
 @Preview
 @Composable
@@ -1726,6 +1774,10 @@ fun TransformableSamplePreview() = androidx.compose.foundation.samples.Transform
 
 @Preview
 @Composable
+fun TransformedPolygonShapeSamplePreview() = androidx.compose.foundation.samples.TransformedPolygonShapeSample()
+
+@Preview
+@Composable
 fun TriStateCheckboxSamplePreview() = androidx.compose.material.samples.TriStateCheckboxSample()
 
 @Preview
@@ -1739,6 +1791,10 @@ fun TwoLineListItemsPreview() = androidx.compose.material.samples.TwoLineListIte
 @Preview
 @Composable
 fun TwoLineRtlLtrListItemsPreview() = androidx.compose.material.samples.TwoLineRtlLtrListItems()
+
+@Preview
+@Composable
+fun UnitSpacePolygonShapeSamplePreview() = androidx.compose.foundation.samples.UnitSpacePolygonShapeSample()
 
 @Preview
 @Composable

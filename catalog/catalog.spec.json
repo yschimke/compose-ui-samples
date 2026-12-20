@@ -1364,8 +1364,17 @@
         },
         {
           "componentId": "LazyDsl/LazyListCacheWindowSample",
-          "preview": "LazyListCacheWindowSampleAndroidPreview",
-          "caption": "`LazyListCacheWindowSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "LazyListCacheWindowSamplePreview",
+          "caption": "`LazyListCacheWindowSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "LazyListCacheWindowSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`LazyListCacheWindowSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "LazyDsl/LazyListCustomScrollUsingLazyLayoutScrollScopeSample",
@@ -1383,8 +1392,17 @@
         },
         {
           "componentId": "LazyDsl/LazyListPrefetchStrategyMigrationSample",
-          "preview": "LazyListPrefetchStrategyMigrationSampleAndroidPreview",
-          "caption": "`LazyListPrefetchStrategyMigrationSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "LazyListPrefetchStrategyMigrationSamplePreview",
+          "caption": "`LazyListPrefetchStrategyMigrationSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "LazyListPrefetchStrategyMigrationSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`LazyListPrefetchStrategyMigrationSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "LazyDsl/LazyRowSample",
@@ -1823,63 +1841,171 @@
       "components": [
         {
           "componentId": "PolygonShape/CustomPolygonShapeSample",
-          "preview": "CustomPolygonShapeSampleAndroidPreview",
-          "caption": "`CustomPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "CustomPolygonShapeSamplePreview",
+          "caption": "`CustomPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "CustomPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`CustomPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/DirectionalPolygonShapeSample",
-          "preview": "DirectionalPolygonShapeSampleAndroidPreview",
-          "caption": "`DirectionalPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "DirectionalPolygonShapeSamplePreview",
+          "caption": "`DirectionalPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "DirectionalPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`DirectionalPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/MorphPolygonShapeSample",
-          "preview": "MorphPolygonShapeSampleAndroidPreview",
-          "caption": "`MorphPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "MorphPolygonShapeSamplePreview",
+          "caption": "`MorphPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "MorphPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`MorphPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/PillStarPolygonShapeSample",
-          "preview": "PillStarPolygonShapeSampleAndroidPreview",
-          "caption": "`PillStarPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "PillStarPolygonShapeSamplePreview",
+          "caption": "`PillStarPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "PillStarPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`PillStarPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/PolygonShapeSample",
-          "preview": "PolygonShapeSampleAndroidPreview",
-          "caption": "`PolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "PolygonShapeSamplePreview",
+          "caption": "`PolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "PolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`PolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/PolygonShapeWithRoundingFractionSample",
-          "preview": "PolygonShapeWithRoundingFractionSampleAndroidPreview",
-          "caption": "`PolygonShapeWithRoundingFractionSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "PolygonShapeWithRoundingFractionSamplePreview",
+          "caption": "`PolygonShapeWithRoundingFractionSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "PolygonShapeWithRoundingFractionSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`PolygonShapeWithRoundingFractionSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/RoundedCornerShapeToPolygonShapeSample",
-          "preview": "RoundedCornerShapeToPolygonShapeSampleAndroidPreview",
-          "caption": "`RoundedCornerShapeToPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "RoundedCornerShapeToPolygonShapeSamplePreview",
+          "caption": "`RoundedCornerShapeToPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "RoundedCornerShapeToPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`RoundedCornerShapeToPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/RuntimeTransformedPolygonShapeSample",
-          "preview": "RuntimeTransformedPolygonShapeSampleAndroidPreview",
-          "caption": "`RuntimeTransformedPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "RuntimeTransformedPolygonShapeSamplePreview",
+          "caption": "`RuntimeTransformedPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "RuntimeTransformedPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`RuntimeTransformedPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/ScaledToFitPolygonShapeSample",
-          "preview": "ScaledToFitPolygonShapeSampleAndroidPreview",
-          "caption": "`ScaledToFitPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "ScaledToFitPolygonShapeSamplePreview",
+          "caption": "`ScaledToFitPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "ScaledToFitPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`ScaledToFitPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/StarPolygonShapeSample",
-          "preview": "StarPolygonShapeSampleAndroidPreview",
-          "caption": "`StarPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "StarPolygonShapeSamplePreview",
+          "caption": "`StarPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "StarPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`StarPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/TransformedPolygonShapeSample",
-          "preview": "TransformedPolygonShapeSampleAndroidPreview",
-          "caption": "`TransformedPolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "TransformedPolygonShapeSamplePreview",
+          "caption": "`TransformedPolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "TransformedPolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`TransformedPolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         },
         {
           "componentId": "PolygonShape/UnitSpacePolygonShapeSample",
-          "preview": "UnitSpacePolygonShapeSampleAndroidPreview",
-          "caption": "`UnitSpacePolygonShapeSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "UnitSpacePolygonShapeSamplePreview",
+          "caption": "`UnitSpacePolygonShapeSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "UnitSpacePolygonShapeSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`UnitSpacePolygonShapeSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         }
       ]
     },
@@ -5248,8 +5374,17 @@
       "components": [
         {
           "componentId": "TaskDispatchers/TaskDispatchersSample",
-          "preview": "TaskDispatchersSampleAndroidPreview",
-          "caption": "`TaskDispatchersSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "TaskDispatchersSamplePreview",
+          "caption": "`TaskDispatchersSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "TaskDispatchersSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`TaskDispatchersSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         }
       ]
     },
@@ -5677,8 +5812,17 @@
       "components": [
         {
           "componentId": "LineHeightStyle/LineHeightStylePerLineSample",
-          "preview": "LineHeightStylePerLineSampleAndroidPreview",
-          "caption": "`LineHeightStylePerLineSample` — Android only (AndroidX snapshot build 16855585)."
+          "preview": "LineHeightStylePerLineSamplePreview",
+          "caption": "`LineHeightStylePerLineSample` — desktop and Android.",
+          "variants": [
+            {
+              "preview": "LineHeightStylePerLineSampleAndroidPreview",
+              "props": {
+                "platform": "android"
+              },
+              "caption": "`LineHeightStylePerLineSample` on Android (AndroidX snapshot build 16855585)."
+            }
+          ]
         }
       ]
     },
@@ -8150,16 +8294,6 @@
       "name": "TextField",
       "section": "Material",
       "components": [
-        {
-          "componentId": "TextField/CustomOutlinedTextFieldBasedOnDecorationBox",
-          "preview": "CustomOutlinedTextFieldBasedOnDecorationBoxPreview",
-          "caption": "`CustomOutlinedTextFieldBasedOnDecorationBox` — desktop only."
-        },
-        {
-          "componentId": "TextField/CustomTextFieldBasedOnDecorationBox",
-          "preview": "CustomTextFieldBasedOnDecorationBoxPreview",
-          "caption": "`CustomTextFieldBasedOnDecorationBox` — desktop only."
-        },
         {
           "componentId": "TextField/OutlinedTextFieldWithInitialValueAndSelection",
           "preview": "OutlinedTextFieldWithInitialValueAndSelectionPreview",

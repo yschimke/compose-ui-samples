@@ -1,6 +1,6 @@
 [versions]
-kotlin = "2.4.21"
-ktfmt = "0.27.0"
+kotlin = "2.5.0"
+ktfmt = "0.29.0"
 
 # Compose Multiplatform (desktop). Held on the SAME line as yschimke/m3-catalog, and for the reason
 # catalog/import.json gives: the vendored samples are pinned to the AndroidX commit whose 1.12.0
@@ -8,11 +8,11 @@ ktfmt = "0.27.0"
 # Skiko move is a render-pipeline risk — see m3-catalog's libs.versions.toml for the long history
 # (an encoder signature change renders an empty sheet while `assemble` stays green). Render before
 # merging one.
-compose-multiplatform = "1.12.2"
+compose-multiplatform = "1.13.0"
 # Material 3 is versioned independently of the Compose Multiplatform BOM. It is here only because
 # upstream's foundation, ui and animation samples reach for `Text`, `Button` and the rest of
 # Material 3 to show something — the material3 SAMPLES are m3-catalog's, not this repository's.
-compose-multiplatform-material3 = "1.12.0-alpha03"
+compose-multiplatform-material3 = "1.13.0"
 # Frozen at 1.7.3 upstream; pure `ImageVector` definitions, resolves cleanly beside the 1.12 line.
 compose-material-icons = "1.7.3"
 androidx-annotation = "1.11.0"
@@ -37,7 +37,7 @@ androidx-compose-snapshot = "1.14.0-SNAPSHOT"
 # The material3 version the snapshot's `*-samples` POMs depend on (its own train). Only the patched
 # sample copies compile against it; the artifacts already carry it at runtime.
 androidx-compose-material3-snapshot = "1.6.0-SNAPSHOT"
-agp = "9.4.1"
+agp = "9.5.3"
 
 # compose-ai-tools: the `ee.schimke.composeai.preview` Gradle plugin and the reusable CI
 # actions/workflows are one release — keep both pinned together (Renovate groups them).

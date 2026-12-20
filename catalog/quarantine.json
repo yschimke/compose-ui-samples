@@ -207,6 +207,16 @@
       "file": "LineBreakSamples.kt",
       "kind": "ANDROID-SPECIFIC",
       "reason": "9 errors: `LineBreak.Strategy` / `Strictness` / `WordBreak`, which exist only on the Android `LineBreak` — desktop text has no configurable line-break strategy."
+    },
+    {
+      "file": "InteractionBarrierSample.kt",
+      "kind": "VERSION SKEW",
+      "reason": "2 errors: `Modifier.interactionBarrier()` is internal in Compose Multiplatform 1.13.0."
+    },
+    {
+      "file": "ProgressiveBlurSamples.kt",
+      "kind": "ANDROID-SPECIFIC",
+      "reason": "4 errors: `android.graphics.RuntimeShader` and `setFloatUniform` — an Android-only AGSL shader with no desktop equivalent."
     }
   ],
   "previews": [
