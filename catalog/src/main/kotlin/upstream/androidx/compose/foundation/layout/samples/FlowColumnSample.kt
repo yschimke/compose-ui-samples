@@ -141,7 +141,7 @@ fun SimpleFlowColumnMaxLinesWithSeeMore() {
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SimpleFlowColumnWithMaxWidth() {
-    var initialWidth = 200.dp // Reversed from initialHeight
+    val initialWidth = 200.dp // Reversed from initialHeight
     var width by remember { mutableStateOf(initialWidth) } // Reversed from height
 
     // Sample includes local edits: https://github.com/yschimke/compose-ui-samples/blob/main/catalog/patches/0005-missing-sampled-annotations.patch

@@ -4,114 +4,114 @@
   "libraries": [
     {
       "name": "foundation",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/foundation/foundation/samples/src/main/java/androidx/compose/foundation/samples"
       ],
-      "artifact": "androidx.compose.foundation:foundation:1.12.0",
-      "files": 41
+      "artifact": "androidx.compose.foundation:foundation:1.13.0",
+      "files": 42
     },
     {
       "name": "foundation-layout",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/foundation/foundation-layout/samples/src/main/java/androidx/compose/foundation/layout/samples"
       ],
-      "artifact": "androidx.compose.foundation:foundation-layout:1.12.0",
+      "artifact": "androidx.compose.foundation:foundation-layout:1.13.0",
       "files": 18
     },
     {
       "name": "ui",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/ui/ui/samples/src/main/java/androidx/compose/ui/samples"
       ],
-      "artifact": "androidx.compose.ui:ui:1.12.0",
-      "files": 28
+      "artifact": "androidx.compose.ui:ui:1.13.0",
+      "files": 29
     },
     {
       "name": "ui-graphics",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/ui/ui-graphics/samples/src/main/java/androidx/compose/ui/graphics/samples"
       ],
-      "artifact": "androidx.compose.ui:ui-graphics:1.12.0",
+      "artifact": "androidx.compose.ui:ui-graphics:1.13.0",
       "files": 4
     },
     {
       "name": "ui-text",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/ui/ui-text/samples/src/main/java/androidx/compose/ui/text/samples"
       ],
-      "artifact": "androidx.compose.ui:ui-text:1.12.0",
-      "files": 10
+      "artifact": "androidx.compose.ui:ui-text:1.13.0",
+      "files": 11
     },
     {
       "name": "ui-unit",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/ui/ui-unit/samples/src/main/java/androidx/compose/ui/unit/samples"
       ],
-      "artifact": "androidx.compose.ui:ui-unit:1.12.0",
+      "artifact": "androidx.compose.ui:ui-unit:1.13.0",
       "files": 2
     },
     {
       "name": "animation",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/animation/animation/samples/src/main/java/androidx/compose/animation/samples"
       ],
-      "artifact": "androidx.compose.animation:animation:1.12.0",
+      "artifact": "androidx.compose.animation:animation:1.13.0",
       "files": 6
     },
     {
       "name": "animation-core",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/animation/animation-core/samples/src/main/java/androidx/compose/animation/core/samples"
       ],
-      "artifact": "androidx.compose.animation:animation-core:1.12.0",
+      "artifact": "androidx.compose.animation:animation-core:1.13.0",
       "files": 8
     },
     {
       "name": "animation-graphics",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/animation/animation-graphics/samples/src/main/java/androidx/compose/animation/graphics/samples"
       ],
-      "artifact": "androidx.compose.animation:animation-graphics:1.12.0",
+      "artifact": "androidx.compose.animation:animation-graphics:1.13.0",
       "files": 0
     },
     {
       "name": "runtime",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/runtime/runtime/samples/src/main/java/androidx/compose/runtime/samples"
       ],
-      "artifact": "androidx.compose.runtime:runtime:1.12.0",
+      "artifact": "androidx.compose.runtime:runtime:1.13.0",
       "files": 15
     },
     {
       "name": "runtime-saveable",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/runtime/runtime-saveable/samples/src/main/java/androidx/compose/runtime/saveable/samples"
       ],
-      "artifact": "androidx.compose.runtime:runtime-saveable:1.12.0",
+      "artifact": "androidx.compose.runtime:runtime-saveable:1.13.0",
       "files": 3
     },
     {
       "name": "material",
-      "ref": "8cb591117137a7d6fb20840d6734b6c554ec8f3d",
+      "ref": "f9fd7ab3b12e28c535bf37ad014dddeb681daae6",
       "paths": [
         "compose/material/material/samples/src/main/java/androidx/compose/material/samples"
       ],
-      "artifact": "androidx.compose.material:material:1.12.0",
+      "artifact": "androidx.compose.material:material:1.13.0",
       "files": 31
     }
   ],
-  "files": 166,
+  "files": 169,
   "quarantined": [
     "androidx/compose/animation/core/samples/AnimatableSamples.kt",
     "androidx/compose/animation/core/samples/TransitionSamples.kt",
@@ -140,12 +140,14 @@
     "androidx/compose/ui/samples/BlurSample.kt",
     "androidx/compose/ui/samples/ComposeViewContextSample.kt",
     "androidx/compose/ui/samples/DialogSample.kt",
+    "androidx/compose/ui/samples/InteractionBarrierSample.kt",
     "androidx/compose/ui/samples/NestedScrollInteropSamples.kt",
     "androidx/compose/ui/samples/PainterSample.kt",
     "androidx/compose/ui/samples/PlacementScopeCoordinatesSample.kt",
     "androidx/compose/ui/samples/PlatformTextInputModifierNodeSample.kt",
     "androidx/compose/ui/samples/PointerInputModifierSamples.kt",
     "androidx/compose/ui/samples/PopupSample.kt",
+    "androidx/compose/ui/samples/ProgressiveBlurSamples.kt",
     "androidx/compose/ui/samples/RulerSample.kt",
     "androidx/compose/ui/samples/SemanticsPropertiesSamples.kt",
     "androidx/compose/ui/samples/SetFrameRateCategorySample.kt",
